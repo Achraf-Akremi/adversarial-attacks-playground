@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+outputs/
+*.JPEG
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.pt
